@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: notion-mcp-server
+  ai:
+    mcp:
+      server:
+        name: notion-mcp-server
+        version: 1.0.0
+        protocol: STREAMABLE
+
+server:
+  port: 8080
+
+notion:
+  api:
+    base-url: https://api.notion.com/v1
+    token: ${NOTION_API_TOKEN}
+    version: 2022-06-28
+
+logging:
+  level:
+    com.notionmcp: DEBUG
+    org.springframework.ai.mcp: DEBUG
